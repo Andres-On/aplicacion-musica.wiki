@@ -106,3 +106,8 @@ Lo que resta para la versión final es conectar las APIs externas, poblar la inf
 
 Este avance demuestra una base sólida del proyecto y deja bien encaminado el tramo final del desarrollo.
 
+<img width="1524" height="789" alt="image" src="https://github.com/user-attachments/assets/caed5877-f34f-4d52-b177-1f56b43fcfc0" />
+<img width="1522" height="793" alt="image" src="https://github.com/user-attachments/assets/0dba209f-e086-4d21-949d-f5e4714e7827" />
+<img width="1532" height="791" alt="image" src="https://github.com/user-attachments/assets/9e6501cc-db35-4990-b63f-fd71e213afb9" />
+
+
