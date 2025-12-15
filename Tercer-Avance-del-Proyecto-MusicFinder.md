@@ -14,4 +14,6 @@ Gracias a estas mejoras, la tercera entrega del proyecto presenta una aplicació
 
 <img width="310" height="692" alt="image" src="https://github.com/user-attachments/assets/94867ea6-5a40-4335-b974-4950137bc754" />
 <img width="313" height="696" alt="image" src="https://github.com/user-attachments/assets/f08a2801-92c4-4b47-a46f-cfae3c902ddb" />
+<img width="312" height="691" alt="image" src="https://github.com/user-attachments/assets/d8cc72ed-cf88-4c9c-a40a-7b931643b3d1" />
+
 
