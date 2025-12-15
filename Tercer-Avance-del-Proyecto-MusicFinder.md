@@ -13,3 +13,5 @@ En la carpeta network se crearon archivos como MusicBrainzApi y RetrofitClient, 
 Gracias a estas mejoras, la tercera entrega del proyecto presenta una aplicación funcional en la que ya se puede buscar artistas, visualizar su información completa, gestionar favoritos y navegar de manera fluida entre las tres pantallas principales. Además, se realizaron capturas de pantalla de la app compilada, demostrando la correcta integración de los datos obtenidos mediante las APIs y la eficacia de la estructura de navegación implementada. Este avance consolida la transición de la aplicación desde un prototipo visual a un producto interactivo con conexión a bases de datos externas, marcando un progreso importante en el desarrollo final de MusicFinder.
 
 <img width="310" height="692" alt="image" src="https://github.com/user-attachments/assets/94867ea6-5a40-4335-b974-4950137bc754" />
+<img width="313" height="696" alt="image" src="https://github.com/user-attachments/assets/f08a2801-92c4-4b47-a46f-cfae3c902ddb" />
+
